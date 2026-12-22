@@ -1,5 +1,7 @@
 # UFO — Ultimate Financial Operations
 
+[Run the dashboard](#quick-start) · [Explore scenarios](#current-capabilities) · [Review forecast limits](#known-boundaries)
+
 UFO is a React + TypeScript dashboard prototype for reviewing revenue,
 expenses, forecasts, uncertainty bands, and what-if scenarios in one local
 workspace.
