@@ -6,6 +6,10 @@ UFO is a React + TypeScript dashboard prototype for reviewing revenue,
 expenses, forecasts, uncertainty bands, and what-if scenarios in one local
 workspace.
 
+![UFO dashboard showing projected June revenue, expenses, runway and uncertainty bands](docs/previews/overview.jpg)
+
+*The bundled scenario projects $200,200 in June revenue and a 51.6% margin. Move the growth slider to compare your own scenario. All values are synthetic.*
+
 ## What changes when growth slows?
 
 ```mermaid
