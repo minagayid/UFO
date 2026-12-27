@@ -6,6 +6,18 @@ UFO is a React + TypeScript dashboard prototype for reviewing revenue,
 expenses, forecasts, uncertainty bands, and what-if scenarios in one local
 workspace.
 
+## What changes when growth slows?
+
+```mermaid
+flowchart LR
+    A["Growth"] --> B["Revenue forecast"] --> C["Projected margin"]
+    D["Expense reduction"] --> E["Cost forecast"] --> C
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Record the projected margin, lower only the growth slider, then compare both forecasts at the same date. Reset growth before testing expense reductions. The built-in data needs no API key.
+
 ## Current capabilities
 
 - Revenue forecasting with 50% and 80% uncertainty bands.
