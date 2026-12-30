@@ -37,7 +37,7 @@ accounting system or a source of verified financial advice.
 ## Quick start
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -62,7 +62,7 @@ src/
 - Data is currently local and synthetic; there is no backend or persistence
   beyond browser storage for the canvas layout.
 - There are no component tests or live financial-data integrations yet.
-- Build and lint checks require the declared npm dependencies to be installed.
+- `npm run build` type-checks the source and writes the bundle to `dist/`. Vite resolves TypeScript sources before older JavaScript copies. There is no standalone lint script.
 
 ## License
 
